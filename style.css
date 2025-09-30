@@ -24,12 +24,14 @@ img{
   font-style: normal;
 }
 h1{
-    color: white; ;
+    color: white;
+    text-align: center;
 }
 p{
     color: antiquewhite;
     text-align: center;
 }
+
 
 
 
